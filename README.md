@@ -19,10 +19,10 @@ Further, we introduce the directive of Semantic Accuracy as an Active Biophysica
 
 If you are building on this research framework or referencing it in an article, please use the following official channels:
 
-⚙️[The Full Repository on GitHub](https://github.com/semanticbiophysics/The-Information-Boundary-Universe)
+⚙️[The Full Repository Here on GitHub](https://github.com/semanticbiophysics/The-Information-Boundary-Universe)
 
 1. **The Core Paper:** Read and cite the full framework on Zenodo at [The Information Boundary Universe](https://zenodo.org/records/22260253).
-2. **The Active Discussion:** Join the community dialog at [Semantic Biophysics on Substack](https://semanticbiophysics.substack.com)
+2. **The Active Discussion:** Join the dialog at [Semantic Biophysics on Substack](https://semanticbiophysics.substack.com)
 3. **[Read the Core Paper (PDF)](./1_semantic_mabn_theory.pdf)**
 4. **[Read the Initial Peer Review (PDF)](./2_ai_peer_review_initial.pdf)**
 5. **[Read the Core Paper (Substack)](https://semanticbiophysics.substack.com/p/the-information-boundary-universe-a84)**
