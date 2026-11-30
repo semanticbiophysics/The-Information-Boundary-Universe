@@ -49,7 +49,7 @@ Synthesizing quantum information theory (Federico Faggin, Giacomo Mauro D’Aria
 
 * Cells Are Quantum Antennas: Living organisms are not passive bags of chemicals. They are specialized, room-temperature quantum noise-filters engineered to tune into that underlying field and hold back thermodynamic decay.
 
-**Why Things Die: The Informational Tipping Point**
+Why Things Die: The Informational Tipping Point
 
 To connect consciousness to hard physics, the framework applies Landauer’s Principle (1961)—a proven law showing that information is physical. Whenever any system erases data or loses informational precision, it pays an unavoidable thermodynamic tax by releasing heat.
 
