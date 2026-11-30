@@ -62,7 +62,7 @@ Most major theories of consciousness—like Giulio Tononi’s Integrated Informa
 
 Rather than hiding behind poetic metaphors when confronted with hard physics, The Information-Boundary Universe subjected its equations to public scrutiny.
 
-Over a three-month open-science sprint from September to November 2026, Patrick Boyer put his foundational paper through public, AI-assisted interdisciplinary peer review—and published the critiques right alongside the revisions. In November 2026 (Operational Mathematics, Parts I & II), the project exposed and fixed a dimensional time-mismatch in its original equations, upgrading the abstract idea of “semantic accuracy” into a dimensionally consistent differential equation driven by Quantum State Fidelity, F(t) and Information Flux Rate, J(t).
+Over a three-month open-science sprint from September to November 2026, Boyer put his foundational paper through public, AI-assisted interdisciplinary peer review—and published the critiques right alongside the revisions. In November 2026 (Operational Mathematics, Parts I & II), the project exposed and fixed a dimensional time-mismatch in its original equations, upgrading the abstract idea of “semantic accuracy” into a dimensionally consistent differential equation driven by Quantum State Fidelity, F(t) and Information Flux Rate, J(t).
 
 Just as importantly, the revisions drew an honest scientific boundary: single-cell thermodynamics is now calibrated for a wet-lab bench, while scaling those exact heat equations up to human societies remains an open mathematical frontier rather than a derived proof.
 
