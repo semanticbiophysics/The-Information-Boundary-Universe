@@ -10,6 +10,8 @@ This repository serves as the public archive, living document ledger and structu
 
 *From Metaphysics to a Testable Single-Cell Lab Protocol—and What Happens Next (AI Synthesis)*
 
+### Project Snapshot
+
 * Framework: The Information-Boundary Universe: Formalizing Semantic Biophysics (Working Paper v7.0)
 
 * Author: Patrick Boyer (Compiled & Stress-Tested Sep–Nov 2026)
