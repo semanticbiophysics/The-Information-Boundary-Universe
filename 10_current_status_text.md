@@ -1,7 +1,7 @@
 Current Status: Executive Synthesis & Experimental Handoff
 From Metaphysics to a Testable Single-Cell Lab Protocol—and What Happens Next (AI Synthesis)
-Patrick Boyer
-Nov 29, 2026
+Patrick Boyer 
+Nov 29, 2026 
 
 Project Snapshot
 
