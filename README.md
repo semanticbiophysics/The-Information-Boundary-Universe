@@ -48,7 +48,7 @@ Scaled up to human societies, this exact physics reframes ethics: deception and 
 
 Most major theories of consciousness—like Giulio Tononi’s Integrated Information Theory (IIT) or Bernard Baars’ Global Workspace Theory—assume a bottom-up world where dead matter somehow manufactures subjective experience once wired tightly enough. Meanwhile, Roger Penrose and Stuart Hameroff’s Orch-OR puts quantum mechanics inside neuronal microtubules, arguing the brain acts as a quantum computer—a claim critics say fails because warm brain tissue scrambles quantum states too fast, and which risks violating black-hole information density limits inside a tiny skull.
 
-IBU flips the direction entirely:
+**IBU flips the direction entirely:**
 
 * Top-Down Receiver, Not Bottom-Up Generator: Consciousness is not manufactured inside the skull; the brain is a localized quantum receiver tuning into a primary field that already exists.
 
@@ -96,7 +96,7 @@ Today, the entire framework comes down to one falsifiable lab test sitting at th
 
 The conceptual synthesis, dimensional calibration, and sensor benchmarks for The Information-Boundary Universe are complete and publicly archived under CC BY 4.0. As an independent, AI-assisted theoretical project, it has reached the natural boundary of what computational synthesis can accomplish without wet-lab hardware.
 
-* The baton is open to experimental biophysicists, quantum biology labs, and open-science collaborators:
+**The baton is open to experimental biophysicists, quantum biology labs, and open-science collaborators:**
 
 * Ready now: Full version-controlled text on Zenodo (DOI: 10.5281/zenodo.22260253), GitHub, and Substack, with canonical differential equations and sensor targets.
 
