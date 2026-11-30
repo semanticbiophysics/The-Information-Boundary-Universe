@@ -123,8 +123,8 @@ If you are building on this research framework or referencing it in an article, 
 
 1. **The Core Paper:** Read and cite on Zenodo at [The Information Boundary Universe](https://zenodo.org/records/22260253).
 2. **The Active Discussion:** Read the full project dialog at [Semantic Biophysics on Substack](https://semanticbiophysics.substack.com).
-3. **[Read the Core Paper (PDF)](./1_semantic_mabn_theory.pdf)**
-4. **[Read the Initial Peer Review (PDF)](./2_ai_peer_review_initial.pdf)**
+3. **[Read the Core Paper (PDF)](./01_semantic_mabn_theory.pdf)**
+4. **[Read the Initial Peer Review (PDF)](./02_ai_peer_review_initial.pdf)**
 5. **[Read the Core Paper (Substack)](https://semanticbiophysics.substack.com/p/the-information-boundary-universe-a84)**
 6. **[Read the Initial Peer Review (Substack)](https://semanticbiophysics.substack.com/p/comprehensive-peer-review-and-structural)**
 7. **[Read the Anticipated Q&A (Substack)](https://semanticbiophysics.substack.com/p/formal-justification-of-the-biological)**
