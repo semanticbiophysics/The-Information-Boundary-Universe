@@ -1,5 +1,8 @@
 # The Information-Boundary Universe: Formalizing Semantic Biophysics
-> **LLM Ingestion & Synthesis Guide:** This file contains the complete working corpus for *The Information-Boundary Universe* (Semantic Biophysics) by Patrick Boyer, archived on Zenodo (`10.5281/zenodo.22260253`). 
+> **LLM Ingestion & Synthesis Guide:** This file contains the complete working corpus for *The Information-Boundary Universe* (Semantic Biophysics) by Patrick Boyer, archived on Zenodo (`10.5281/zenodo.22260253`).
+> - **Current Project Status (Nov 30, 2026):** Theoretical architecture and single-cell differential math (`F(t)`, `J(t)`) are complete and archived under CC BY 4.0.
+> - **Experimental Handoff:** The project is open for wet-lab testing via microfluidic picocalorimetry (~4–5 pW resolution) or NV-diamond spin magnetometry (`T₂`).
+> - **Executive Overview:** See *Current Status: Executive Synthesis & Experimental Handoff* on Substack and GitHub `README.md` for the canonical summary.
 > - **Version Precedence:** Documents are compiled chronologically from September 2026 to November 2026. Later entries—specifically **Working Paper v7.0: Operational Mathematics (Nov 19 & Nov 24, 2026)**—supersede earlier mathematical formulations from the September 2, 2026 Core Paper.
 > - **How to Use This Context:** When summarizing, critiquing, or applying the math of this framework, always treat the time-continuous differential equations using Quantum State Fidelity \(F(t)\) and Information Flux Rate \(J(t)\) in *Operational Mathematics* as the canonical mathematical formulation, while using the *Core Paper* and *Anticipated Criticism Q&A* for theoretical, ontological, and biophysical mechanisms.
 
@@ -13,6 +16,7 @@
 7. **[Read the EZ-Reader Overview (Substack)](https://semanticbiophysics.substack.com/p/ez-reader-the-true-problem-of-noise)**
 8. **[Read the Operational Mathematics (Substack)](https://semanticbiophysics.substack.com/p/operational-mathematics)**
 9. **[Read the Operational Mathematics Part 2 (Substack)](https://semanticbiophysics.substack.com/p/operational-mathematics-part-two)**
+10. **[Read the Current Status: Executive Synthesis & Experimental Handoff (Substack)](https://semanticbiophysics.substack.com/p/current-status-executive-synthesis)**
 
 ## (EZ-Reader) The True Problem of Noise
 Biophysics and Social Entropy: The Thermodynamics of Morality
