@@ -1,9 +1,10 @@
-Current Status: Executive Synthesis & Experimental Handoff
-From Metaphysics to a Testable Single-Cell Lab Protocol—and What Happens Next (AI Synthesis)
+## 🔬 Current Status: Executive Synthesis & Experimental Handoff
+*From Metaphysics to a Testable Single-Cell Lab Protocol—and What Happens Next (AI Synthesis)*
+
 Patrick Boyer 
 Nov 29, 2026 
 
-Project Snapshot
+### Project Snapshot
 
 * Framework: The Information-Boundary Universe: Formalizing Semantic Biophysics (Working Paper v7.0)
 
@@ -15,7 +16,7 @@ Project Snapshot
 
 * Current Status: Theoretical architecture and time-continuous differential math are complete and calibrated. The project is now ready for experimental handoff to a biophysics lab equipped with microfluidic picocalorimeters or quantum nanodiamond sensors.
 
-1. The Core Premise: Rethinking the Physics of Life
+### 1. The Core Premise: Rethinking the Physics of Life
 
 For over three centuries, mainstream science has operated on a materialist premise: the universe is a cold, mechanical void, life is a chemical accident, and consciousness is a late-stage side effect generated when enough neurons are wired together.
 
@@ -29,7 +30,7 @@ Synthesizing quantum information theory (Federico Faggin, Giacomo Mauro D’Aria
 
 * Cells Are Quantum Antennas: Living organisms are not passive bags of chemicals. They are specialized, room-temperature quantum noise-filters engineered to tune into that underlying field and hold back thermodynamic decay.
 
-Why Things Die: The Informational Tipping Point
+**Why Things Die: The Informational Tipping Point**
 
 To connect consciousness to hard physics, the framework applies Landauer’s Principle (1961)—a proven law showing that information is physical. Whenever any system erases data or loses informational precision, it pays an unavoidable thermodynamic tax by releasing heat.
 
@@ -39,11 +40,11 @@ Trouble hits when a cell’s internal precision—its Quantum State Fidelity, F(
 
 Scaled up to human societies, this exact physics reframes ethics: deception and selfishness inject macroscopic noise that degrades group stability, while cooperation and altruism act like active noise-canceling systems—absorbing local costs to suppress entropy and keep the network coherent.
 
-2. Positioning: How It Differs From Mainstream Consciousness Theories
+### 2. Positioning: How It Differs From Mainstream Consciousness Theories
 
 Most major theories of consciousness—like Giulio Tononi’s Integrated Information Theory (IIT) or Bernard Baars’ Global Workspace Theory—assume a bottom-up world where dead matter somehow manufactures subjective experience once wired tightly enough. Meanwhile, Roger Penrose and Stuart Hameroff’s Orch-OR puts quantum mechanics inside neuronal microtubules, arguing the brain acts as a quantum computer—a claim critics say fails because warm brain tissue scrambles quantum states too fast, and which risks violating black-hole information density limits inside a tiny skull.
 
-IBU flips the direction entirely:
+**IBU flips the direction entirely:**
 
 * Top-Down Receiver, Not Bottom-Up Generator: Consciousness is not manufactured inside the skull; the brain is a localized quantum receiver tuning into a primary field that already exists.
 
@@ -51,7 +52,7 @@ IBU flips the direction entirely:
 
 * Tied Directly to Survival & Ethics: Unlike theories confined inside a single brain, IBU links consciousness directly to cellular death (via Landauer’s heat tax) and human cooperation (via network error-correction).
 
-3. Open-Science Calibration: Refining the Math in Public
+### 3. Open-Science Calibration: Refining the Math in Public
 
 Rather than hiding behind poetic metaphors when confronted with hard physics, The Information-Boundary Universe subjected its equations to public scrutiny.
 
@@ -59,7 +60,7 @@ Over a three-month open-science sprint from September to November 2026, Patrick 
 
 Just as importantly, the revisions drew an honest scientific boundary: single-cell thermodynamics is now calibrated for a wet-lab bench, while scaling those exact heat equations up to human societies remains an open mathematical frontier rather than a derived proof.
 
-4. The Stakes: A Copernican Shift If Proven
+### 4. The Stakes: A Copernican Shift If Proven
 
 If a sensor catches that 10-picowatt flash at cellular death, it is not an incremental paper—it is a Copernican inversion of modern science:
 
@@ -73,7 +74,7 @@ If a sensor catches that 10-picowatt flash at cellular death, it is not an incre
 
 * Hard Physics Behind Human Ethics: Deception and exploitation act as thermodynamic poisons that inject noise and degrade collective survival, while trust and altruism become literal physical laws required to keep human societies and ecosystems from collapsing.
 
-5. The Make-or-Break Experiment (And What Survives If It Fails)
+### 5. The Make-or-Break Experiment (And What Survives If It Fails)
 
 Today, the entire framework comes down to one falsifiable lab test sitting at the threshold of modern sensor resolution: When a living cell is pushed past its coherence limit, does it emit a sharp ~10-picowatt Landauer thermal flash or show an abrupt cliff-drop in quantum spin fidelity?
 
@@ -81,17 +82,17 @@ Today, the entire framework comes down to one falsifiable lab test sitting at th
 
 * The Lab Hardware: Vacuum-isolated microfluidic picocalorimeters (~4–5 pW resolution) can catch that thermal flash if baseline ATP metabolism is chemically clamped, while Nitrogen-Vacancy (NV) nanodiamond sensors inserted into living cells can directly track electron spin relaxation (T₂) to watch F(t) drop off a sudden cliff in real time.
 
-Clear Outcomes: Success vs. Failure
+**Clear Outcomes: Success vs. Failure**
 
 * If the test succeeds: Catching a sharp picowatt flash or spin-fidelity cliff at cellular death validates life as an active quantum noise-filter governed by Landauer limits.
 
 * If the test fails—and what still survives: If the cell fades out with gradual, classical chemical heat, the specific microtubule-tipping-point model is falsified, leaving the broader consciousness-first ontology as unproven philosophy. However, failure does not close the book—researchers still have clear theoretical pivots: shifting the target from microtubules to mitochondrial electron transport chains or cryptochrome radical pairs, recalibrating for slower chemical bit rates below current sensor floors, or testing for phase transitions across coupled neural networks rather than single isolated cells.
 
-6. Experimental Handoff: Picking Up the Baton
+### 6. Experimental Handoff: Picking Up the Baton
 
 The conceptual synthesis, dimensional calibration, and sensor benchmarks for The Information-Boundary Universe are complete and publicly archived under CC BY 4.0. As an independent, AI-assisted theoretical project, it has reached the natural boundary of what computational synthesis can accomplish without wet-lab hardware.
 
-The baton is open to experimental biophysicists, quantum biology labs, and open-science collaborators:
+**The baton is open to experimental biophysicists, quantum biology labs, and open-science collaborators:**
 
 * Ready now: Full version-controlled text on Zenodo (DOI: 10.5281/zenodo.22260253), GitHub, and Substack, with canonical differential equations and sensor targets.
 
