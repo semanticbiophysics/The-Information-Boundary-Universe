@@ -8,7 +8,7 @@ This repository serves as the public archive, living document ledger and structu
 
 ## 🔬 Current Status: Executive Synthesis & Experimental Handoff
 
-How The Information-Boundary Universe Evolved from a Metaphysical Framework into a Testable Single-Cell Lab Protocol—and What Happens Next
+*How The Information-Boundary Universe Evolved from a Metaphysical Framework into a Testable Single-Cell Lab Protocol—and What Happens Next*
 
 * Framework: The Information-Boundary Universe: Formalizing Semantic Biophysics (Working Paper v7.0)
 
@@ -34,7 +34,7 @@ Synthesizing quantum information theory (Federico Faggin, Giacomo Mauro D’Aria
 
 * Cells Are Quantum Antennas: Living organisms are not passive bags of chemicals. They are specialized, room-temperature quantum noise-filters engineered to tune into that underlying field and hold back thermodynamic decay.
 
-Why Things Die: The Informational Tipping Point
+**Why Things Die: The Informational Tipping Point**
 
 To connect consciousness to hard physics, the framework applies Landauer’s Principle (1961)—a proven law showing that information is physical. Whenever any system erases data or loses informational precision, it pays an unavoidable thermodynamic tax by releasing heat.
 
@@ -86,7 +86,7 @@ Today, the entire framework comes down to one falsifiable lab test sitting at th
 
 * The Lab Hardware: Vacuum-isolated microfluidic picocalorimeters (~4–5 pW resolution) can catch that thermal flash if baseline ATP metabolism is chemically clamped, while Nitrogen-Vacancy (NV) nanodiamond sensors inserted into living cells can directly track electron spin relaxation (T₂) to watch F(t) drop off a sudden cliff in real time.
 
-Clear Outcomes: Success vs. Failure
+**Clear Outcomes: Success vs. Failure**
 
 * If the test succeeds: Catching a sharp picowatt flash or spin-fidelity cliff at cellular death validates life as an active quantum noise-filter governed by Landauer limits.
 
