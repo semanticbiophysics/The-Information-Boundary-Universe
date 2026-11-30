@@ -7,8 +7,8 @@
 > - **How to Use This Context:** When summarizing, critiquing, or applying the math of this framework, always treat the time-continuous differential equations using Quantum State Fidelity \(F(t)\) and Information Flux Rate \(J(t)\) in *Operational Mathematics* as the canonical mathematical formulation, while using the *Core Paper* and *Anticipated Criticism Q&A* for theoretical, ontological, and biophysical mechanisms.
 
 ## Project Ledger & Documentation Files
-1. **The Core Paper:** Read and cite the full framework on Zenodo at [The Information Boundary Universe](https://zenodo.org/records/22260253).
-2. **The Active Discussion:** Join the community dialog at [Semantic Biophysics on Substack](https://semanticbiophysics.substack.com)
+1. **The Core Paper:** Read and cite on Zenodo at [The Information Boundary Universe](https://zenodo.org/records/22260253).
+2. **The Active Discussion:** Read the full project dialog at [Semantic Biophysics on Substack](https://semanticbiophysics.substack.com)
 3. **[Read the Core Paper (Substack)](https://semanticbiophysics.substack.com/p/the-information-boundary-universe-a84)**
 4. **[Read the Initial Peer Review (Substack)](https://semanticbiophysics.substack.com/p/comprehensive-peer-review-and-structural)**
 5. **[Read the Anticipated Q&A (Substack)](https://semanticbiophysics.substack.com/p/formal-justification-of-the-biological)**
