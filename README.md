@@ -8,7 +8,7 @@ This repository serves as the public archive, living document ledger and structu
 
 ## 🔬 Current Status: Executive Synthesis & Experimental Handoff
 
-*How The Information-Boundary Universe Evolved from a Metaphysical Framework into a Testable Single-Cell Lab Protocol—and What Happens Next*
+*How The Information-Boundary Universe Evolved from Metaphysics to a Testable Single-Cell Lab Protocol—and What Happens Next (AI Synthesis).*
 
 * Framework: The Information-Boundary Universe: Formalizing Semantic Biophysics (Working Paper v7.0)
 
