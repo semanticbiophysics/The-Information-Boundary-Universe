@@ -6,7 +6,7 @@ This repository serves as the public archive, living document ledger and structu
 
 ---
 
-## 🔬 Current Status: Executive Synthesis & Experimental Handoff
+## 🔬 Current Status: Executive Summary & Experimental Handoff
 
 *From Metaphysics to a Testable Single-Cell Lab Protocol—and What Happens Next (AI Synthesis)*
 
@@ -131,7 +131,7 @@ If you are building on this research framework or referencing it in an article, 
 8. **[Read the EZ-Reader Overview (Substack)](https://semanticbiophysics.substack.com/p/ez-reader-the-true-problem-of-noise)**
 9. **[Read the Operational Mathematics (Substack)](https://semanticbiophysics.substack.com/p/operational-mathematics)**
 10. **[Read the Operational Mathematics Part 2 (Substack)](https://semanticbiophysics.substack.com/p/operational-mathematics-part-two)**
-11. **[Read the Executive Synthesis & Experimental Handoff (Substack)](https://semanticbiophysics.substack.com/p/current-status-executive-synthesis)**
+11. **[Read the Executive Summary & Experimental Handoff (Substack)](https://semanticbiophysics.substack.com/p/current-status-executive-synthesis)**
 12. **[Read the AI & LLM Series Index (llms.txt)](https://semanticbiophysics.github.io/The-Information-Boundary-Universe/llms.txt)**
 
 ---
