@@ -1,4 +1,4 @@
-## Current Status: Executive Synthesis & Experimental Handoff
+## Current Status: Executive Summary & Experimental Handoff
 *From Metaphysics to a Testable Single-Cell Lab Protocol—and What Happens Next (AI Synthesis)*
 
 Patrick Boyer 
